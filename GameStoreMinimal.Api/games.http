@@ -1,0 +1,34 @@
+﻿GET http://localhost:5044/games/
+Accept: application/json
+
+###
+
+GET http://localhost:5044/games/1
+Accept: application/json
+
+###
+
+POST http://localhost:5044/games/
+Content-Type: application/json
+
+{
+  "name": "Test",
+  "genreId": 1,
+  "price": 59.99,
+  "releaseDate": "2024-01-01"
+}
+
+###
+PUT http://localhost:5044/games/1
+Content-Type: application/json
+
+{
+  "id": 1, 
+  "name": "The Legend of Zelda: Breath of the Wild",
+  "genreId": 2,
+  "price": 49.99,
+  "releaseDate": "2017-03-03"
+}
+
+###
+DELETE http://localhost:5044/games/4
